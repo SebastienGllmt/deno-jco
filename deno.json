@@ -1,0 +1,10 @@
+{
+  "tasks": {
+    "componentize": "jco componentize --wit ./adder/world.wit --world-name adder --out ./adder/adder.wasm --disable=all ./adder/adder.js"
+  },
+  "nodeModulesDir": "auto",
+  "imports": {
+    "@bytecodealliance/componentize-js": "npm:@bytecodealliance/componentize-js@^0.19.3",
+    "@bytecodealliance/jco": "npm:@bytecodealliance/jco@^1.15.3"
+  }
+}
